@@ -1,0 +1,1 @@
+const form=document.querySelector('#plan-form');const result=document.querySelector('#plan-result');form.addEventListener('submit',event=>{event.preventDefault();const role=new FormData(form).get('role');result.textContent=`Great choice. Start by translating your teaching experience into a ${role} story this week.`;});
